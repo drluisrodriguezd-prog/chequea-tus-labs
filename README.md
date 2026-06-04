@@ -4,6 +4,9 @@
 
 **Orientación inteligente sobre análisis de laboratorio — Cochabamba, Bolivia**
 
+### [→ Ver demo en vivo](https://chequea-tus-labs.vercel.app/)
+
+[![Live Demo](https://img.shields.io/badge/Demo-en_vivo-7FB3D5?style=for-the-badge&logo=vercel&logoColor=F1ECE2)](https://chequea-tus-labs.vercel.app/)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-0A0B0E?style=for-the-badge&logo=next.js&logoColor=F1ECE2)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-0A0B0E?style=for-the-badge&logo=typescript&logoColor=F1ECE2)](https://www.typescriptlang.org/)
 [![Tailwind](https://img.shields.io/badge/Tailwind-3.4-0A0B0E?style=for-the-badge&logo=tailwindcss&logoColor=F1ECE2)](https://tailwindcss.com/)
